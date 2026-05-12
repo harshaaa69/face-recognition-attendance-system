@@ -6,10 +6,6 @@ __pycache__/
 .DS_Store
 .env
 
-backend/attendance.db
-backend/registered_faces/*
-!backend/registered_faces/.gitkeep
-
 frontend/.streamlit/
 
 .vscode/
